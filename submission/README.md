@@ -1,5 +1,7 @@
 # Carbide Claude community submission
 
+Version `1.107.1`: `list_calendars` runs from Carbide's new calendars domain instead of its scheduling domain, with unchanged inputs, results and access.
+
 Version `1.107.0`: `list_crm_field_mappings` rows for a HubSpot connection now also carry `integration_id`, the same id as their `connection_id`: every connected account, HubSpot's and CompanyCam's included, is an integration row. Tool names and parameters are unchanged.
 
 Version `1.106.0`: scheduling roles have `max_per_crew`, the most people holding the role one crew may have (null for no limit). `create_crew`, `update_crew_details`, `create_crew_member`, `update_crew_member_profile`, `unarchive_crew_member` and `unarchive_crew` refuse a write that would put more of a role on a crew. `update_job_team` names the new crew's person in each role limited to 1 per crew on the job and removes the old crew's; people named by hand stay, and a person the role's `max_per_job` has no room for is skipped. Tool names and parameters are unchanged.
