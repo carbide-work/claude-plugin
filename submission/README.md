@@ -1,5 +1,7 @@
 # Carbide Claude community submission
 
+Version `1.107.2`: the appointment, booking, slot size, reminder, cancellation reason and sales target tools (`list_appointments`, `get_appointment`, `find_appointment_options`, `book_appointment`, `cancel_appointment`, `send_appointment_confirmation`, `extend_appointment`, `update_appointment_location`, `get_booking_evidence`, `list_slot_sizes`, `create_slot_size`, `update_slot_size`, `delete_slot_size`, `list_appointment_reminder_settings`, `create_appointment_reminder_setting`, `update_appointment_reminder_setting`, `delete_appointment_reminder_setting`, `list_cancellation_reasons`, `list_sales_targets`, `create_estimator_sales_target`, `update_sales_target`, `delete_estimator_sales_target`) run from Carbide's estimate scheduling domain, renamed from its scheduling domain, with unchanged names, inputs, results and access.
+
 Version `1.107.1`: `list_calendars` runs from Carbide's new calendars domain instead of its scheduling domain, with unchanged inputs, results and access.
 
 Version `1.107.0`: `list_crm_field_mappings` rows for a HubSpot connection now also carry `integration_id`, the same id as their `connection_id`: every connected account, HubSpot's and CompanyCam's included, is an integration row. Tool names and parameters are unchanged.
