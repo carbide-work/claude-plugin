@@ -36,6 +36,7 @@ Claude automatically loads the relevant skill, or you can invoke one directly us
 - `/carbide:carbide-appointment-scheduling`
 - `/carbide:carbide-organization-team-and-routing`
 - `/carbide:carbide-intake-public-page-and-communications`
+- `/carbide:carbide-custom-booking-page`
 - `/carbide:carbide-production-management`
 - `/carbide:carbide-integrations-webhooks-and-api-keys`
 - `/carbide:carbide-phone-agents`
