@@ -1,6 +1,6 @@
 # Carbide Claude community submission
 
-Version `1.132.0`: the `job_label` argument of `create_checklist_item` and `update_checklist_item` is deprecated 2026-12-10 and removed on or after 2027-01-09, with nothing replacing it. A job's page now shows each checked checklist item in its header by its `label`, with its `description` on hover, so leave `job_label` out. `list_checklist_items` still returns it, but nothing shows it. Other tools and arguments are unchanged.
+Version `1.133.0`: the new `pause_block` tool pauses one work block from a date range starting today or later: the work planned on those days moves to the working days after the pause, the block ends later and the blocks that wait for it follow, and the job's status is unchanged. `get_check_in_day` and `submit_job_check_in` take an optional `start_block_id`: on a date before that block's first work day, the check-in moves the block's start to the date and reports the hours worked on it; `get_check_in_day` returns `starts_block` with the move or why it is refused, and a job check-in carries `started_block_id`. Other tools and arguments are unchanged.
 
 Version `1.129.0`: GoHighLevel is available to every organization. The GoHighLevel tools (`configure_gohighlevel_sync`, `control_gohighlevel_sync`, `list_gohighlevel_pipelines`, `configure_gohighlevel_lifecycle_stage`, `list_gohighlevel_field_mapping_options` and the opportunity status rule tools) are listed for owners and admins of every organization, no longer only where GoHighLevel was turned on. Nothing else changes.
 
