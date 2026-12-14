@@ -6,7 +6,7 @@ description: Inspect, create, update, and pause Carbide phone agents when the or
 # Carbide phone agents
 
 1. Read `get_phone_agent_defaults`, `list_phone_agent_voice_options`, and `list_phone_agents` before proposing configuration.
-2. Use an available voice ID and keep the agent's instructions within the business purpose the user supplied.
+2. Use an available voice ID and keep the agent's instructions within the business purpose the user supplied. Every agent needs `human_escalation_phone_number`, the number callers are transferred to: an agent takes new project requests only, and connects anyone who needs something else to a person. Ask the user for it; never invent one.
 3. Create or update one agent at a time, then re-read it to verify the effective configuration.
 4. Explain that pausing stops the agent from handling calls before calling `pause_phone_agent`.
 5. If these tools are absent, report that the organization does not currently have the phone-agents feature or the user lacks access; do not substitute customer phone-number tools.
