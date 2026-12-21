@@ -5,7 +5,7 @@ description: Audit and configure Carbide organization profile, members, staff ro
 
 # Carbide organization, team, and routing
 
-Start by reading the current state with `get_organization`, member and profile lists, estimator and CSR routing rules, project areas, trades, equipment, coordination, crew members, and crews.
+Start by reading the current state with `get_organization`, member and profile lists, estimator and CSR routing rules, project types, trades, equipment, coordination, crew members, and crews.
 
 - Use `list_health_check_issues` to prioritize missing setup.
 - Make the smallest requested configuration change and re-read it afterward.
@@ -28,7 +28,7 @@ The organization routes estimators and CSRs with ordered rule lists.
 
 ## Estimator settings
 
-- `list_estimator_profiles` returns every estimator setting, preference levels per project area, the performance rate (owners and admins only) and a `settings_url`. Add an anchor such as `#performance-rate` to point a person at one setting.
+- `list_estimator_profiles` returns every estimator setting, preference levels per project type, the performance rate (owners and admins only) and a `settings_url`. Add an anchor such as `#performance-rate` to point a person at one setting.
 - Preference levels go through `update_estimator_profile_project_areas`, the rate through `update_estimator_profile_performance_rate`, and "use default" switches through `set_estimator_setting_default`.
 - Sales targets: `list_sales_targets`, then `create_estimator_sales_target`, `update_sales_target` or `delete_estimator_sales_target`. Work addresses: `list_estimator_work_addresses` and the create, update and delete tools. Starting addresses: the organization's with `get_estimate_scheduling_settings` and `update_estimate_scheduling_settings`, an estimator's own with `get_estimator_starting_address` and `update_estimator_profile`'s `starting_address_id` (a verified address id from `find_or_create_verified_address`, or null to use the organization's). The drive from the starting address to the day's first appointment counts against the maximum driving time.
 
