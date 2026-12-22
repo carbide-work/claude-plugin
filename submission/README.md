@@ -1,5 +1,7 @@
 # Carbide Claude community submission
 
+Version `1.146.3` is a security update of the server's frameworks, including the OAuth sign-in a connection uses. A client that registered a `localhost` redirect URI may now return to it on any port, as OAuth allows for native and command-line apps (it already could on `127.0.0.1` and `[::1]`). No tool, argument, result, scope or authorization changed.
+
 Version `1.146.2` is a security update of the server's frameworks. A tool sent `null` for an optional argument that has a default (as strict clients send for every key they leave unset) still runs with that default, as before. No tool, argument, result, scope or authorization changed.
 
 Version `1.146.1` renames Project areas to Project types in the wording of the tools, the server instructions and the packaged skills: `list_project_areas`, `create_project_area`, `update_project_area`, `delete_project_area`, `update_estimator_profile_project_areas` and the other tools that mention them now say project types. No tool or argument is renamed or removed: the names and the `project_area_ids` arguments are unchanged.
