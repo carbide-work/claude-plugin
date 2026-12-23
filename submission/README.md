@@ -1,5 +1,7 @@
 # Carbide Claude community submission
 
+Version `1.149.2` makes job import find the request of a PaintScout quote that Carbide created. For a draft job made from such a quote, `get_job_customer_match` (and the deprecated `get_paintscout_job_import_customer_match`) returns that request as `source_request`, and `approve_job` with `attach_to_request` puts the job on it; both answered before that the quote was not created from a Carbide request. A quote made in PaintScout still has no request. No tool or parameter was added, removed or renamed, and existing tools keep their scopes and authorization.
+
 Version `1.149.1` always lists the current project types from Settings in the internal and public definitions `get_request_intake_definition` returns, without publishing the form again. No tool or parameter was removed or renamed.
 
 Version `1.149.0` adds two fields to every quote `get_quote` and `list_quotes` return. `origin` says how the quote began: `automatic` for the quote Carbide makes for a request and creates in PaintScout, `paintscout` for a quote made in PaintScout. `sync_error` says what is wrong with an automatic quote's sync with PaintScout, from its most pressing open sync issue (`message`, `last_seen_at`); it is null when nothing is, and always for a `paintscout` quote. A request's automatic quote is listed before PaintScout has it, with no `external_quote` and no totals yet. The two tools' descriptions say so. No tool or parameter was removed or renamed, and existing tools keep their scopes and authorization.
