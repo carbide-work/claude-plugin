@@ -1,5 +1,9 @@
 # Carbide Claude community submission
 
+Version `1.150.1` moves ending the day close to home from times starting at 5 PM to the last two hours of each estimator's day (their work hours, time blocks and one-off availability that date): a slot starting then, or later, with nothing after it that day is offered only within the estimator's maximum driving time of their starting address. The `end_day_close_to_home` descriptions on `get_estimate_scheduling_settings`, `update_estimate_scheduling_settings`, `update_estimator_profile` and `get_estimator_starting_address` say so.
+
+Version `1.150.0` lets estimators end their day close to home: `end_day_close_to_home` on `get_estimate_scheduling_settings` and `update_estimate_scheduling_settings` (an evening slot with nothing after it that day is offered only within the estimator's maximum driving time of their starting address), on `update_estimator_profile` for one estimator, and in `get_estimator_starting_address`. `update_estimate_scheduling_settings` keeps every setting a call leaves out. No tool or parameter was removed or renamed.
+
 Version `1.149.2` makes job import find the request of a PaintScout quote that Carbide created. For a draft job made from such a quote, `get_job_customer_match` (and the deprecated `get_paintscout_job_import_customer_match`) returns that request as `source_request`, and `approve_job` with `attach_to_request` puts the job on it; both answered before that the quote was not created from a Carbide request. A quote made in PaintScout still has no request. No tool or parameter was added, removed or renamed, and existing tools keep their scopes and authorization.
 
 Version `1.149.1` always lists the current project types from Settings in the internal and public definitions `get_request_intake_definition` returns, without publishing the form again. No tool or parameter was removed or renamed.
