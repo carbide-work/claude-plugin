@@ -1,5 +1,7 @@
 # Carbide Claude community submission
 
+Version `1.151.0` adds the `needs_review` workflow status to the `list_requests` filters. A customer cancelling their appointment no longer closes the request: it waits as `needs_review` until staff close it or book it again. Its `status` is `await_admin_booking`, and that filter value no longer matches it.
+
 Version `1.150.1` moves ending the day close to home from times starting at 5 PM to the last two hours of each estimator's day (their work hours, time blocks and one-off availability that date): a slot starting then, or later, with nothing after it that day is offered only within the estimator's maximum driving time of their starting address. The `end_day_close_to_home` descriptions on `get_estimate_scheduling_settings`, `update_estimate_scheduling_settings`, `update_estimator_profile` and `get_estimator_starting_address` say so.
 
 Version `1.150.0` lets estimators end their day close to home: `end_day_close_to_home` on `get_estimate_scheduling_settings` and `update_estimate_scheduling_settings` (an evening slot with nothing after it that day is offered only within the estimator's maximum driving time of their starting address), on `update_estimator_profile` for one estimator, and in `get_estimator_starting_address`. `update_estimate_scheduling_settings` keeps every setting a call leaves out. No tool or parameter was removed or renamed.
