@@ -5,7 +5,7 @@ description: Configure Carbide intake choices, request links, public booking con
 
 # Carbide intake, public page, and communications
 
-1. Read the relevant current settings before changing them: custom fields, lead sources, timeline options, outcome reasons, source definitions and values, referrers, request links, public page, project copy, reminders, and templates.
+1. Read the relevant current settings before changing them: custom fields, lead sources, timeline options, outcome reasons, request links (each opens one of the booking pages), public page, project copy, reminders, and templates.
 2. Preserve IDs referenced by existing requests or templates. Prefer archive/deactivate behavior exposed by the tool over inventing a deletion workflow.
 3. Preview email or calendar content before updating it when a preview tool is available.
 4. For sending domains and identities, report verification state precisely. Only request a verification check after the user says the required DNS record exists.
